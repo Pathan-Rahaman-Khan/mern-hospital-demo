@@ -1,7 +1,7 @@
 import React from 'react';
 import { useEffect, useState } from "react";
 
-const API = (import.meta.env.VITE_API_URL || "http://localhost:5000").replace(/\/$/, "");
+const API = (import.meta.env.VITE_API_URL || "https://mern-hospital-demo-y1s9.onrender.com").replace(/\/$/, "");
 
 export default function App() {
   const [patients, setPatients] = useState([]);
